@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projeto de novas cores do Akuma para Street Fighter Alpha 2 SNES.">
+  <title>Akuma Color Project | Street Fighter Alpha 2</title>
+  <style>
+    :root{--bg:#090b12;--panel:#131827;--line:#293149;--red:#e32636;--gold:#f4c65e;--muted:#9da8bd}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#29243b 0,#101421 42%,var(--bg) 78%);color:#f4f5fa;font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit}
+    .topbar{height:68px;border-bottom:1px solid #34394b;background:#080a10eF;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
+    .brand{font-weight:900;letter-spacing:1.5px;font-size:18px}.brand b{color:var(--red)}
+    .nav{display:flex;gap:26px;align-items:center;font-size:12px;font-weight:bold;letter-spacing:1px}.nav a{text-decoration:none;color:#cbd2e2}.nav a:hover{color:var(--gold)}
+    .download{border:1px solid #8c3945;border-radius:4px;padding:11px 15px;color:#ffb7bd!important;background:#35151d}
+    .hero{max-width:1120px;margin:auto;padding:72px 24px 46px;display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold}
+    h1{font-size:clamp(38px,7vw,76px);line-height:.94;margin:16px 0;text-transform:uppercase;letter-spacing:-2px}
+    h1 span{color:var(--red);display:block}
+    .lead{color:#b9c2d3;line-height:1.7;max-width:570px;font-size:15px}
+    .hero-art{border:1px solid #343b51;background:linear-gradient(145deg,#1b2030,#10131d);padding:18px;text-align:center;box-shadow:0 18px 55px #0008}
+    .hero-art img{height:240px;width:auto;image-rendering:pixelated;max-width:100%}
+    .hero-caption{color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:10px}
+    .notice{max-width:1072px;margin:0 auto 54px;padding:0 24px}
+    .notice-inner{border:1px solid #65434a;background:linear-gradient(90deg,#32151c,#1b1721);padding:17px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+    .notice strong{letter-spacing:1px}.soon{color:#ff9aa4;font-size:12px;font-weight:bold;letter-spacing:2px}
+    main{max-width:1120px;margin:auto;padding:0 24px 70px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:22px}
+    h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}
+    .section-head p{margin:0;color:var(--muted);font-size:12px}
+    .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .color-card{background:linear-gradient(160deg,#171e2d,#101521);border:1px solid var(--line);min-width:0;transition:transform .18s,border-color .18s}
+    .color-card:hover{transform:translateY(-4px);border-color:#8b5360}
+    .sprite-wrap{height:250px;display:flex;align-items:center;justify-content:center;background-color:#e60000;background-image:linear-gradient(45deg,#ffffff0c 25%,transparent 25%,transparent 75%,#ffffff0c 75%),linear-gradient(45deg,#ffffff0c 25%,transparent 25%,transparent 75%,#ffffff0c 75%);background-position:0 0,8px 8px;background-size:16px 16px;overflow:hidden}
+    .sprite-wrap img{height:216px;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated}
+    .card-info{padding:13px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .card-info span{font-size:11px;font-weight:900;letter-spacing:1px}.card-info small{font-size:10px;color:var(--muted)}
+    .coming-card .sprite-wrap{background:#171b28}.coming-mark{font-size:70px;color:#596176;font-weight:200}
+    .about{margin-top:58px;padding:25px;border:1px solid var(--line);background:#111725}
+    .about p{color:#b9c2d3;line-height:1.7;margin-bottom:0}
+    footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:#7f8aa1;font-size:11px;letter-spacing:1px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{max-width:340px}.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:12px}}
+    @media(max-width:560px){.topbar{padding:0 14px}.brand{font-size:14px}.nav{gap:9px;font-size:10px}.nav a:not(.download){display:none}.download{padding:9px}.hero{padding-left:18px;padding-right:18px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.sprite-wrap{height:210px}.sprite-wrap img{height:185px}.section-head{display:block}.section-head p{margin-top:8px}.notice{padding:0 18px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">AKUMA <b>COLOR PROJECT</b></div>
+    <nav class="nav" aria-label="Navegação">
+      <a href="#inicio">INÍCIO</a><a href="#cores">CORES</a><a href="#sobre">SOBRE</a>
+      <a class="download" href="#download">DOWNLOAD</a>
+    </nav>
+  </header>
+  <section class="hero" id="inicio">
+    <div>
+      <div class="eyebrow">FAN PROJECT · SUPER NINTENDO</div>
+      <h1>STREET FIGHTER <span>ALPHA 2</span></h1>
+      <p class="lead">Novas variações de cores do Akuma para Street Fighter Alpha 2 de Super Nintendo. Explore a galeria e acompanhe as novidades do projeto.</p>
+    </div>
+    <div class="hero-art">
+      <img src="assets/thumbs/akuma-01.png" alt="Akuma, primeiro frame da primeira variação de cor">
+      <div class="hero-caption">AKUMA · COLOR VARIATIONS</div>
+    </div>
+  </section>
+  <section class="notice" id="download">
+    <div class="notice-inner"><strong>DOWNLOAD DAS NOVAS CORES</strong><span class="soon">EM BREVE</span></div>
+  </section>
+  <main>
+    <section id="cores">
+      <div class="section-head"><h2>Galeria de cores</h2><p>12 variações planejadas · primeiros frames</p></div>
+      <div class="gallery">
+        
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-01.png" alt="Primeiro frame da variação 01 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 01</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-02.png" alt="Primeiro frame da variação 02 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 02</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-03.png" alt="Primeiro frame da variação 03 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 03</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-04.png" alt="Primeiro frame da variação 04 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 04</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-05.png" alt="Primeiro frame da variação 05 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 05</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-06.png" alt="Primeiro frame da variação 06 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 06</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-07.png" alt="Primeiro frame da variação 07 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 07</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-08.png" alt="Primeiro frame da variação 08 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 08</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-09.png" alt="Primeiro frame da variação 09 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 09</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-10.png" alt="Primeiro frame da variação 10 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 10</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card">
+        <div class="sprite-wrap"><img src="assets/thumbs/akuma-11.png" alt="Primeiro frame da variação 11 do Akuma"></div>
+        <div class="card-info"><span>VARIAÇÃO 11</span><small>Akuma · SNES</small></div>
+      </article>
+
+      <article class="color-card coming-card">
+        <div class="sprite-wrap"><div class="coming-mark">?</div></div>
+        <div class="card-info"><span>VARIAÇÃO 12</span><small>Em breve</small></div>
+      </article>
+      </div>
+    </section>
+    <section class="about" id="sobre">
+      <div class="eyebrow">SOBRE O PROJETO</div>
+      <h2>Novas cores para Akuma</h2>
+      <p>Projeto de personalização visual para Street Fighter Alpha 2 SNES. As imagens da galeria mostram o primeiro frame de cada GIF enviado. A seção de download será liberada quando o conteúdo estiver pronto.</p>
+    </section>
+  </main>
+  <footer>FAN-MADE PROJECT · STREET FIGHTER ALPHA 2 SNES · 2026</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Akuma Color Project — Street Fighter Alpha 2 SNES
+
+## Publicar no GitHub Pages
+1. Extraia o arquivo ZIP no seu computador.
+2. Abra seu repositório: https://github.com/glaysonmaster/street-fighter-alpha-2-snes
+3. Clique em **Add file** > **Upload files**.
+4. Abra a pasta extraída e arraste para o GitHub o arquivo `index.html` e a pasta `assets` (não arraste apenas o ZIP).
+5. Clique em **Commit changes**.
+6. No repositório, abra **Settings** > **Pages**.
+7. Em **Build and deployment**, escolha **Deploy from a branch**.
+8. Selecione a branch **main** e a pasta **/(root)**; clique em **Save**.
+9. Aguarde a publicação. O endereço será:
+   https://glaysonmaster.github.io/street-fighter-alpha-2-snes/
+
+## Observação
+Foram incluídos 11 GIFs recebidos e suas miniaturas PNG, cada uma extraída do primeiro frame. A galeria já reserva um espaço para a variação 12, ainda sem imagem.
