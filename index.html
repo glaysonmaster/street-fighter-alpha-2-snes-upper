@@ -96,7 +96,6 @@
     .bg-cinza { background-color: #b0bec5; }
     .bg-vinho-escuro { background-color: #5e1914; }
 
-    /* --- GALERIA DE PRINTS --- */
     .galeria-prints {
       display: flex;
       flex-wrap: wrap;
@@ -164,7 +163,7 @@
 <body>
 
   <header class="topbar">
-    <div class="brand">ALPHA 2 <b>STREET FIGHTER ALPHA 2 UPPER SNES</b></div>
+    <div class="brand">STREET FIGHTER ALPHA 2 UPPER SNES</div>
     <nav class="nav" aria-label="Navegação">
       <a href="#inicio">INÍCIO</a><a href="#modificacoes">MODIFICAÇÕES</a><a href="#sobre">PROJETO</a>
     </nav>
@@ -206,12 +205,9 @@
       </div>
     </section>
 
-    <section class="about" id="sobre">
-      <div class="eyebrow">SOBRE O PROJETO</div>
-      <h2>Modificações visuais em Street Fighter Alpha 2</h2>
-      <p>Este é um projeto de fãs para apresentar modificações gráficas feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você encontrará prints, vídeos e exemplos das novas aparências e das correções visuais. As cores exibidas são apenas demonstrações do projeto: não são arquivos de paleta para baixar.</p>
-      
-      <div class="unlock">
+    <!-- Seção 2: Unlock e Prints -->
+    <section class="about" style="margin-top: 20px;">
+      <div class="unlock" style="margin-top: 0;">
         <strong>Como habilitar Shin Akuma</strong>
         <p>Na tela de seleção, coloque o cursor no Akuma e pressione <kbd>START</kbd> cinco vezes para habilitar Shin Akuma.</p>
         
@@ -228,7 +224,7 @@
       </div>
     </section>
 
-    <!-- NOVA SEÇÃO: BARRA X -->
+    <!-- Nova Seção: Barra X -->
     <section class="about" id="barra-x">
       <div class="eyebrow">PERSONAGENS STREET FIGHTER</div>
       <h2>Nova Barra X</h2>
@@ -237,6 +233,37 @@
         <img src="assets/kenz2.png" alt="Personagem Ken" onclick="abrirModal(this.src)">
         <img src="assets/kenx.png" alt="Personagem Ken X" onclick="abrirModal(this.src)">
         <img src="assets/kenz1.png" alt="Personagem Ken 1" onclick="abrirModal(this.src)">
+      </div>
+    </section>
+
+    <!-- NOVA SEÇÃO: Sobre Mim e Doações (Caixa Separada) -->
+    <section class="about" id="sobre" style="margin-top: 30px;">
+      <div class="eyebrow">APOIE O PROJETO</div>
+      <h2>Sobre mim e o projeto</h2>
+      
+      <p style="margin-bottom: 15px;"><strong>Quem sou eu?</strong> Sou um fã apaixonado por jogos de luta e cresci jogando Street Fighter Alpha 2 no Super Nintendo. Este projeto nasceu da vontade de mostrar as modificações visuais que sempre sonhei em ver no jogo — desde as cores dos personagens até os mínimos detalhes.</p>
+      
+      <p style="margin-bottom: 15px;">Joguei muito Alpha 2 quando era mais novo e passava horas imaginando como seria poder selecionar o Akuma com a roupa roxa. Naquela época, eu procurava códigos que não existiam... Hoje, com perseverança e enfrentando todas as dificuldades técnicas, consegui transformar aquele sonho em realidade.</p>
+      
+      <p style="margin-bottom: 25px;">Mesmo com tantas modificações por aí, sempre tem aquele detalhe que não gostamos. Por isso, decidi criar algo ao meu gosto. Enfrentei os bugs e as limitações do console. Esse é um projeto feito com paixão, e quero compartilhar isso com vocês.</p>
+      
+      <!-- Caixa de Doação e Contato -->
+      <div style="margin: 0 auto; max-width: 700px; display: flex; flex-direction: column; gap: 15px;">
+        
+        <div style="padding: 20px; background: #1b2233; border: 1px dashed var(--gold); border-radius: 8px; text-align: center;">
+          <strong style="color: var(--gold); font-size: 16px; text-transform: uppercase; letter-spacing: 1px;">Ajude o projeto a não morrer</strong>
+          <p style="color: #b9c2d3; font-size: 14px; margin-top: 10px; margin-bottom: 0;">
+            Se você gosta do meu trabalho e quer incentivar a continuidade desse projeto, considere fazer uma doação. Toda ajuda é bem-vinda para manter essa paixão viva!
+          </p>
+        </div>
+
+        <div style="padding: 20px; background: #080a10; border: 1px solid #34394b; border-radius: 8px; text-align: center;">
+          <span style="color: #9da8bd; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Entre em contato / Doe via PIX:</span>
+          <a href="mailto:Glaysonmestre2013@gmail.com" style="color: #ffffff; font-size: 20px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; transition: 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#ffffff'">
+            Glaysonmestre2013@gmail.com
+          </a>
+        </div>
+
       </div>
     </section>
   </main>
