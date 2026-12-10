@@ -27,7 +27,7 @@
     h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}
     .section-head p{margin:0;color:var(--muted);font-size:12px}
     /* Galeria sem cartões, molduras ou fundos: somente os sprites alinhados. */
-    .gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:10px;row-gap:18px;align-items:center}
+    .gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:2px;row-gap:10px;align-items:center}
     .color-card{background:transparent;border:0;min-width:0;text-align:center;padding:0;transition:none}
     .color-card:hover{transform:none;border-color:transparent}
     .sprite-wrap{height:126px;display:flex;align-items:center;justify-content:center;background:transparent;overflow:visible;padding:0}
@@ -43,8 +43,8 @@
     kbd{display:inline-block;padding:2px 7px;border:1px solid #596176;border-radius:4px;background:#0b0e17;color:#fff;font:bold 12px Arial}
     footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:#7f8aa1;font-size:11px;letter-spacing:1px}
     @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:44px}.hero-art{max-width:300px}.gallery{grid-template-columns:repeat(5,minmax(0,1fr))}.nav{gap:14px}}
-    @media(max-width:600px){.topbar{padding:12px 14px;gap:12px;flex-wrap:wrap}.brand{font-size:14px}.nav{gap:14px;font-size:10px}.hero{padding-left:18px;padding-right:18px}.gallery{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:8px;row-gap:14px}.sprite-wrap{height:105px}.sprite-wrap img{height:94px}.card-info span{font-size:9px}.card-info small{font-size:9px}.section-head{display:block}.section-head p{margin-top:8px}main{padding-left:14px;padding-right:14px}}
-    @media(max-width:390px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:600px){.topbar{padding:12px 14px;gap:12px;flex-wrap:wrap}.brand{font-size:14px}.nav{gap:14px;font-size:10px}.hero{padding-left:18px;padding-right:18px}.gallery{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:2px;row-gap:8px}.sprite-wrap{height:105px}.sprite-wrap img{height:94px}.card-info span{font-size:9px}.card-info small{font-size:9px}.section-head{display:block}.section-head p{margin-top:8px}main{padding-left:14px;padding-right:14px}}
+    @media(max-width:390px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:1px}}
   </style>
 </head>
 <body>
