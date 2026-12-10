@@ -5,75 +5,268 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Projeto de fãs mostrando modificações visuais em Street Fighter Alpha 2 para Super Nintendo.">
   <title>Street Fighter Alpha 2 SNES — Projeto de Modificações</title>
+  
+  <!-- Fonte do Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  
   <style>
     :root{--bg:#090b12;--line:#293149;--red:#e32636;--gold:#f4c65e;--muted:#9da8bd}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;background:radial-gradient(ellipse at 50% -15%,#29243b 0,#101421 42%,var(--bg) 78%);color:#f4f5fa;font-family:Arial,Helvetica,sans-serif}
+    
+    /* Barra de Navegação */
     .topbar{min-height:68px;border-bottom:1px solid #34394b;background:#080a10ef;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
     .brand{font-weight:900;letter-spacing:1.5px;font-size:18px}.brand b{color:var(--red)}
     .nav{display:flex;gap:26px;align-items:center;font-size:12px;font-weight:bold;letter-spacing:1px}.nav a{text-decoration:none;color:#cbd2e2}.nav a:hover{color:var(--gold)}
-    .hero{max-width:1120px;margin:auto;padding:62px 24px 38px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
-    .eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold}
-    .hero-title-img{display:block;width:100%;max-width:520px;height:auto;margin:16px 0;image-rendering:pixelated}
-    .lead{color:#b9c2d3;line-height:1.7;max-width:590px;font-size:15px}
-    .hero-art{border:1px solid #343b51;background:linear-gradient(145deg,#1b2030,#10131d);padding:12px 18px;text-align:center;box-shadow:0 18px 55px #0008}
-    .hero-art img{display:block;width:100%;height:auto;max-height:230px;object-fit:contain;image-rendering:pixelated}
-    .hero-caption{color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:8px}
+    
+    /* Área do Hero (Topo) */
+    .hero{max-width:1120px;margin:auto;padding:62px 24px 38px;display:flex;flex-direction:column;align-items:center;text-align:center}
+    .eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold;margin-bottom:16px}
+    .hero-title-img{display:block;width:100%;max-width:300px;height:auto;margin:10px 0 20px;image-rendering:pixelated}
+    .lead{color:#b9c2d3;line-height:1.7;max-width:700px;font-size:15px;margin:0 auto}
+    
+    /* Conteúdo Principal */
     main{max-width:1120px;margin:auto;padding:0 24px 64px}
     .section-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin:10px 0 20px}
     h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}.section-head p{margin:0;color:var(--muted);font-size:12px}
+    
+    /* Título Shin Akuma */
+    .titulo-shin {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 48px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      text-align: center;
+      margin: 0 0 20px 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    }
+
+    /* Imagem do Shin Akuma */
     .shin-banner{width:100%;margin:0 auto;overflow:hidden}
     .shin-banner img{display:block;width:100%;height:auto;max-width:100%}
+    
+    /* Sobre o projeto */
     .about{margin-top:46px;padding:23px;border:1px solid var(--line);background:#111725}.about p{color:#b9c2d3;line-height:1.7;margin-bottom:0}
     .unlock{margin-top:20px;padding:18px 20px;border-left:3px solid var(--red);background:#171b28}.unlock strong{display:block;color:#fff;letter-spacing:.5px;margin-bottom:7px}.unlock p{margin:0;color:#c5ccda;line-height:1.65}
     kbd{display:inline-block;padding:2px 7px;border:1px solid #596176;border-radius:4px;background:#0b0e17;color:#fff;font:bold 12px Arial}
     footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:#7f8aa1;font-size:11px;letter-spacing:1px}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:44px}.hero-art{max-width:420px}}
+    
+    /* Responsividade (Celular) */
+    @media(max-width:900px){.hero{padding-top:44px}}
     @media(max-width:600px){.topbar{padding:12px 14px;gap:12px;flex-wrap:wrap}.brand{font-size:14px}.nav{gap:14px;font-size:10px}.hero{padding:40px 18px 30px}main{padding-left:14px;padding-right:14px}.section-head{display:block}.section-head p{margin-top:8px}}
+
+    /* --- O QUADRO DO SHIN AKUMA (igual ao About) --- */
+    .caixa-shin {
+      margin-top: 20px;
+      padding: 25px;
+      border: 1px solid var(--line);
+      background: #111725;
+      text-align: center;
+    }
+
+    /* --- LEGENDA DE CORES E BOTÕES --- */
+    .legenda-cores {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 25px;
+    }
+    .cor-item {
+      display: flex;
+      align-items: center;
+      background: #080a10;
+      border: 1px solid #34394b;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+      color: #fff;
+      gap: 8px;
+      font-weight: bold;
+    }
+    .bolinha {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 3px rgba(0,0,0,0.8) inset;
+    }
+    
+    /* Cores das bolinhas */
+    .bg-roxo { background-color: #b15eff; }
+    .bg-vermelho { background-color: #ff4d4d; }
+    .bg-branco { background-color: #ffffff; }
+    .bg-vinho { background-color: #8b2252; }
+    .bg-amarelo { background-color: #f4c65e; }
+    .bg-verde { background-color: #4caf50; }
+    .bg-rosa { background-color: #ff69b4; }
+    .bg-laranja { background-color: #ff9800; }
+    .bg-marrom { background-color: #8b4513; }
+    .bg-cinza { background-color: #b0bec5; }
+    .bg-vinho-escuro { background-color: #5e1914; }
+
+    /* --- ESTILOS DA IMAGEM CLICÁVEL --- */
+    .zoomable {
+      max-width: 100%; 
+      height: auto; 
+      display: block; 
+      margin-top: 15px; 
+      border: 1px solid #293149;
+      cursor: zoom-in;
+      transition: opacity 0.3s;
+    }
+    .zoomable:hover {
+      opacity: 0.8;
+    }
+
+    /* --- ESTILOS DO POP-UP (MODAL) --- */
+    .modal {
+      display: none; 
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.92); 
+      backdrop-filter: blur(5px); 
+      align-items: center; 
+      justify-content: center; 
+    }
+
+    .modal-conteudo {
+      width: 90vw; 
+      max-width: 1200px; 
+      max-height: 90vh; 
+      object-fit: contain; 
+      border: 2px solid #293149;
+      box-shadow: 0 0 35px rgba(0,0,0,0.9);
+      animation: zoomIn 0.3s ease;
+      image-rendering: pixelated; 
+    }
+
+    .fechar-modal {
+      position: absolute;
+      top: 20px;
+      right: 35px;
+      color: #fff;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: color 0.3s;
+      z-index: 1001; 
+    }
+    .fechar-modal:hover {
+      color: var(--red);
+    }
+
+    @keyframes zoomIn {
+      from {transform: scale(0.8); opacity: 0;}
+      to {transform: scale(1); opacity: 1;}
+    }
   </style>
 </head>
 <body>
+
   <header class="topbar">
-    <div class="brand">ALPHA 2 <b>SNES PROJECT</b></div>
+    <div class="brand">STREET FIGHTER ALPHA 2 UPPER SNES<b></b></div>
     <nav class="nav" aria-label="Navegação">
       <a href="#inicio">INÍCIO</a><a href="#modificacoes">MODIFICAÇÕES</a><a href="#sobre">PROJETO</a>
     </nav>
   </header>
 
+  <!-- Seção do Título Principal -->
   <section class="hero" id="inicio">
-    <div>
-      <div class="eyebrow">FAN PROJECT · SUPER NINTENDO</div>
-      <img class="hero-title-img" src="assets/sfa2.png" alt="Street Fighter Alpha 2 SNES — título do projeto">
-      <p class="lead">Um projeto de fãs dedicado a mostrar as modificações visuais feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você vai encontrar prints, vídeos e alterações de cores dos personagens.</p>
-    </div>
-    <div class="hero-art">
-      <img src="assets/animacao-03.gif" alt="Akuma original com uniforme roxo em animação">
-      <div class="hero-caption">SHIN AKUMA</div>
-    </div>
+    <div class="eyebrow">FAN PROJECT · SUPER NINTENDO</div>
+    <img class="hero-title-img" src="assets/sfa2.png" alt="Street Fighter Alpha 2 SNES — título do projeto">
+    <p class="lead">Um projeto de fãs dedicado a mostrar as modificações visuais feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você vai encontrar prints, vídeos e alterações de cores dos personagens.</p>
   </section>
 
   <main>
+    <!-- Seção 1: Shin Akuma (Agora dentro do quadro) -->
     <section id="modificacoes">
       <div class="section-head">
-        <h2>Modificações de cores — Shin Akuma</h2>
+        <h2>Modificações de cores</h2>
         <p>Prévia das aparências no jogo</p>
       </div>
-      <div class="shin-banner">
-        <img src="assets/shin akuma.png" alt="Shin Akuma com várias variações de cores">
+      
+      <!-- Início do Quadro (igual ao About) -->
+      <div class="caixa-shin">
+        <h3 class="titulo-shin">Shin Akuma</h3>
+
+        <!-- Imagem das cores (Centralizada com display block e margin auto) -->
+        <div class="shin-banner" style="text-align: center; padding: 10px 0;">
+          <img src="assets/shin akuma.png" alt="Shin Akuma com várias variações de cores" style="max-width: 600px; width: 100%; height: auto; margin: 0 auto; display: block;">
+        </div>
+
+        <!-- Legenda de Cores e Botões (Bolinha + Botão) -->
+        <div class="legenda-cores">
+          <div class="cor-item"><span class="bolinha bg-roxo"></span> SR</div>
+          <div class="cor-item"><span class="bolinha bg-vermelho"></span> SM</div>
+          <div class="cor-item"><span class="bolinha bg-vinho"></span> SF</div>
+          <div class="cor-item"><span class="bolinha bg-verde"></span> CF</div>
+          <div class="cor-item"><span class="bolinha bg-vinho-escuro"></span> CM</div>
+          <div class="cor-item"><span class="bolinha bg-amarelo"></span> CF</div>
+          <div class="cor-item"><span class="bolinha bg-rosa"></span> C+S</div>
+          <div class="cor-item"><span class="bolinha bg-branco"></span> 2 S</div>
+          <div class="cor-item"><span class="bolinha bg-rosa"></span> 2 C</div>
+          <div class="cor-item"><span class="bolinha bg-laranja"></span> AUTO G SOCO</div>
+          <div class="cor-item"><span class="bolinha bg-marrom"></span> AUTO G CHUTE</div>
+        </div>
       </div>
+      <!-- Fim do Quadro -->
     </section>
 
+    <!-- Seção 2: Sobre o Projeto -->
     <section class="about" id="sobre">
       <div class="eyebrow">SOBRE O PROJETO</div>
       <h2>Modificações visuais em Street Fighter Alpha 2</h2>
       <p>Este é um projeto de fãs para apresentar modificações gráficas feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você encontrará prints, vídeos e exemplos das novas aparências e das correções visuais. As cores exibidas são apenas demonstrações do projeto: não são arquivos de paleta para baixar.</p>
+      
       <div class="unlock">
         <strong>Como habilitar Shin Akuma</strong>
-        <p>Na tela de seleção, destaque o Akuma normal e pressione <kbd>START</kbd> cinco vezes para habilitar Shin Akuma.</p>
+        <p>Na tela de seleção, coloque o cursor no Akuma e pressione <kbd>START</kbd> cinco vezes para habilitar Shin Akuma.</p>
+        
+        <img src="assets/screen1.png" alt="Print da tela de seleção mostrando o Akuma" class="zoomable" onclick="abrirModal(this.src)">
       </div>
     </section>
   </main>
-  <footer>PROJETO  STREET FIGHTER ALPHA 2 UPPER  SNES · 2026</footer>
+
+  <footer>PROJETO STREET FIGHTER ALPHA 2 UPPER SNES · 2026</footer>
+
+  <!-- Estrutura do Pop-up -->
+  <div id="meuModal" class="modal">
+    <span class="fechar-modal" onclick="fecharModal()">&times;</span>
+    <img class="modal-conteudo" id="imgModal" alt="Imagem ampliada">
+  </div>
+
+  <!-- Script do Pop-up -->
+  <script>
+    const modal = document.getElementById("meuModal");
+    const modalImg = document.getElementById("imgModal");
+
+    function abrirModal(src) {
+      modal.style.display = "flex"; 
+      modalImg.src = src;
+    }
+
+    function fecharModal() {
+      modal.style.display = "none";
+    }
+
+    modal.onclick = function(e) {
+      if (e.target === modal) {
+        fecharModal();
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal.style.display === 'flex') {
+        fecharModal();
+      }
+    });
+  </script>
 </body>
 </html>
