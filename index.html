@@ -57,44 +57,67 @@
       text-align: center;
     }
 
-    .legenda-cores {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 25px;
+    .comandos-legenda {
+      width: 100%;
+      margin: 20px auto 18px;
+      text-align: center;
+      color: #cbd2e2;
+      font-size: clamp(12px, 1vw, 15px);
+      line-height: 1.75;
     }
-    .cor-item {
+    .comandos-legenda p { margin: 2px 0; }
+    .comandos-legenda b { color: #fff; font-weight: 800; }
+    .comandos-legenda span { color: #77839a; padding: 0 4px; }
+    
+    .comandos-faixa {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(11, minmax(0, 1fr));
+      gap: clamp(6px, 1vw, 12px);
+      align-items: center;
+    }
+    .comando {
+      height: clamp(42px, 4.2vw, 58px);
+      min-width: 0;
+      border-radius: 8px;
       display: flex;
       align-items: center;
-      background: #080a10;
-      border: 1px solid #34394b;
-      padding: 6px 12px;
-      border-radius: 4px;
-      font-size: 13px;
+      justify-content: center;
       color: #fff;
-      gap: 8px;
-      font-weight: bold;
-    }
-    .bolinha {
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      display: inline-block;
-      box-shadow: 0 0 3px rgba(0,0,0,0.8) inset;
+      font-family: 'Bebas Neue', Impact, sans-serif;
+      font-size: clamp(16px, 1.8vw, 26px);
+      line-height: 1;
+      letter-spacing: 1px;
+      border: 1px solid rgba(0,0,0,0.2);
+      box-shadow: inset 0 3px 0 rgba(255,255,255,0.3), 
+                  inset 0 -4px 0 rgba(0,0,0,0.2),
+                  0 4px 6px rgba(0,0,0,0.3);
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
     }
     
-    .bg-roxo { background-color: #b15eff; }
-    .bg-vermelho { background-color: #ff4d4d; }
-    .bg-branco { background-color: #ffffff; }
-    .bg-vinho { background-color: #8b2252; }
-    .bg-amarelo { background-color: #f4c65e; }
-    .bg-verde { background-color: #4caf50; }
-    .bg-rosa { background-color: #ff69b4; }
-    .bg-laranja { background-color: #ff9800; }
-    .bg-marrom { background-color: #8b4513; }
-    .bg-cinza { background-color: #b0bec5; }
-    .bg-vinho-escuro { background-color: #5e1914; }
+    .comando-roxo { background: linear-gradient(180deg, #c56cf2, #8d35d2); }
+    .comando-vermelho { background: linear-gradient(180deg, #ff7b7b, #e52d43); }
+    .comando-vinho { background: linear-gradient(180deg, #c56b99, #72204d); }
+    .comando-branco { background: linear-gradient(180deg, #ffffff, #d5d8df); color: #29232d; text-shadow: none; }
+    .comando-verde { background: linear-gradient(180deg, #7dd174, #32984b); }
+    .comando-marrom { background: linear-gradient(180deg, #a85d5c, #592b2b); }
+    .comando-amarelo { background: linear-gradient(180deg, #fce07b, #e8b64c); color: #4a3b22; text-shadow: none; }
+    .comando-rosa { background: linear-gradient(180deg, #f38bc0, #bd4385); }
+    .comando-rosa-claro { background: linear-gradient(180deg, #ff9bd2, #e65aaf); }
+    .comando-laranja { background: linear-gradient(180deg, #ffc04e, #ed8b00); }
+    .comando-marrom-escuro { background: linear-gradient(180deg, #b66b32, #713914); }
+
+    @media(max-width:650px) {
+      .comandos-faixa {
+        width: 100%;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .comando { height: 46px; font-size: 18px; }
+      .comandos-legenda { text-align: left; }
+    }
 
     .galeria-prints {
       display: flex;
@@ -189,18 +212,25 @@
           <img src="assets/shin akuma.png" alt="Shin Akuma com várias variações de cores" style="max-width: 600px; width: 100%; height: auto; margin: 0 auto; display: block;">
         </div>
 
-        <div class="legenda-cores">
-          <div class="cor-item"><span class="bolinha bg-roxo"></span> SR</div>
-          <div class="cor-item"><span class="bolinha bg-vermelho"></span> SM</div>
-          <div class="cor-item"><span class="bolinha bg-vinho"></span> SF</div>
-          <div class="cor-item"><span class="bolinha bg-verde"></span> CF</div>
-          <div class="cor-item"><span class="bolinha bg-vinho-escuro"></span> CM</div>
-          <div class="cor-item"><span class="bolinha bg-amarelo"></span> CF</div>
-          <div class="cor-item"><span class="bolinha bg-rosa"></span> C+S</div>
-          <div class="cor-item"><span class="bolinha bg-branco"></span> 2 S</div>
-          <div class="cor-item"><span class="bolinha bg-rosa"></span> 2 C</div>
-          <div class="cor-item"><span class="bolinha bg-laranja"></span> AUTO G SOCO</div>
-          <div class="cor-item"><span class="bolinha bg-marrom"></span> AUTO G CHUTE</div>
+        <!-- Exatamente o texto que você deixou -->
+        <div class="comandos-legenda" aria-label="Legenda dos comandos">
+          <p><b>SR</b> = Soco fraco <span>·</span> <b>SM</b> = Soco médio <span>·</span> <b>SF</b> = Soco forte</p>
+           <span>·</span> <b>CR</b> = Chute fraco <span>·</span> <b>CM</b> = Chute médio <span>·</span> <b>CF</b> = Chute forte</p>
+           <span>
+        </div>
+        
+        <div class="comandos-faixa" aria-label="Códigos das cores">
+          <div class="comando comando-roxo">SR</div>
+          <div class="comando comando-vermelho">SM</div>
+          <div class="comando comando-vinho">SF</div>
+          <div class="comando comando-branco">2 S</div>
+          <div class="comando comando-verde">CR</div>
+          <div class="comando comando-marrom">CM</div>
+          <div class="comando comando-amarelo">CF</div>
+          <div class="comando comando-rosa">2 C</div>
+          <div class="comando comando-rosa-claro">S+C</div>
+          <div class="comando comando-laranja">AUTO S</div>
+          <div class="comando comando-marrom-escuro">AUTO C</div>
         </div>
       </div>
     </section>
@@ -236,19 +266,13 @@
       </div>
     </section>
 
-    <!-- NOVA SEÇÃO: Sobre Mim e Doações (Caixa Separada) -->
+    <!-- SEÇÃO SOBRE -->
     <section class="about" id="sobre" style="margin-top: 30px;">
       <div class="eyebrow">APOIE O PROJETO</div>
       <h2>Sobre mim e o projeto</h2>
       
-      <p style="margin-bottom: 15px;"><strong>Quem sou eu?</strong> Sou um fã apaixonado por jogos de luta e cresci jogando Street Fighter Alpha 2 no Super Nintendo. Este projeto nasceu da vontade de mostrar as modificações visuais que sempre sonhei em ver no jogo — desde as cores dos personagens até os mínimos detalhes.</p>
-      
-      <p style="margin-bottom: 15px;">Joguei muito Alpha 2 quando era mais novo e passava horas imaginando como seria poder selecionar o Akuma com a roupa roxa. Naquela época, eu procurava códigos que não existiam... Hoje, com perseverança e enfrentando todas as dificuldades técnicas, consegui transformar aquele sonho em realidade.</p>
-      
-      <p style="margin-bottom: 25px;">Mesmo com tantas modificações por aí, sempre tem aquele detalhe que não gostamos. Por isso, decidi criar algo ao meu gosto. Enfrentei os bugs e as limitações do console. Esse é um projeto feito com paixão, e quero compartilhar isso com vocês.</p>
-      
       <!-- Caixa de Doação e Contato -->
-      <div style="margin: 0 auto; max-width: 700px; display: flex; flex-direction: column; gap: 15px;">
+      <div style="margin: 0 auto; max-width: 700px; display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
         
         <div style="padding: 20px; background: #1b2233; border: 1px dashed var(--gold); border-radius: 8px; text-align: center;">
           <strong style="color: var(--gold); font-size: 16px; text-transform: uppercase; letter-spacing: 1px;">Ajude o projeto a não morrer</strong>
@@ -259,9 +283,12 @@
 
         <div style="padding: 20px; background: #080a10; border: 1px solid #34394b; border-radius: 8px; text-align: center;">
           <span style="color: #9da8bd; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Entre em contato / Doe via PIX:</span>
-          <a href="mailto:Glaysonmestre2013@gmail.com" style="color: #ffffff; font-size: 20px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; transition: 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#ffffff'">
+          
+          <!-- E-mail corrigido para não vazar no celular -->
+          <a href="mailto:Glaysonmestre2013@gmail.com" style="color: #ffffff; font-size: 20px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; transition: 0.3s; word-break: break-all; display: inline-block; max-width: 100%;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#ffffff'">
             Glaysonmestre2013@gmail.com
           </a>
+          
         </div>
 
       </div>
