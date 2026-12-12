@@ -91,23 +91,25 @@
       line-height: 1;
       letter-spacing: 1px;
       border: 1px solid rgba(0,0,0,0.2);
+      /* Efeito 3D mantido */
       box-shadow: inset 0 3px 0 rgba(255,255,255,0.3), 
                   inset 0 -4px 0 rgba(0,0,0,0.2),
                   0 4px 6px rgba(0,0,0,0.3);
       text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
     }
     
-    .comando-roxo { background: linear-gradient(180deg, #c56cf2, #8d35d2); }
-    .comando-vermelho { background: linear-gradient(180deg, #ff7b7b, #e52d43); }
-    .comando-vinho { background: linear-gradient(180deg, #c56b99, #72204d); }
-    .comando-branco { background: linear-gradient(180deg, #ffffff, #d5d8df); color: #29232d; text-shadow: none; }
-    .comando-verde { background: linear-gradient(180deg, #7dd174, #32984b); }
-    .comando-marrom { background: linear-gradient(180deg, #a85d5c, #592b2b); }
-    .comando-amarelo { background: linear-gradient(180deg, #fce07b, #e8b64c); color: #4a3b22; text-shadow: none; }
-    .comando-rosa { background: linear-gradient(180deg, #f38bc0, #bd4385); }
-    .comando-rosa-claro { background: linear-gradient(180deg, #ff9bd2, #e65aaf); }
-    .comando-laranja { background: linear-gradient(180deg, #ffc04e, #ed8b00); }
-    .comando-marrom-escuro { background: linear-gradient(180deg, #b66b32, #713914); }
+    /* Cores EXATAS com os códigos HEX que você mandou */
+    .comando-roxo { background: #63209A; } /* Roxo - Soco fraco */
+    .comando-vermelho { background: #DC1515; } /* Vermelho - Soco médio */
+    .comando-vinho-arroxeado { background: #9431C5; } /* Vinho arroxeado - Soco forte */
+    .comando-verde { background: #239C31; } /* Verde - Chute fraco */
+    .comando-vinho { background: #691594; } /* Vinho - Chute médio */
+    .comando-amarelo { background: #EDCF19; color: #29232d; text-shadow: none; } /* Amarelo - Chute forte */
+    .comando-rosa-escuro { background: #D65A9C; } /* Rosa escuro - Soco + chute */
+    .comando-branco { background: #FFFFFF; color: #29232d; text-shadow: none; } /* Branco - Dois socos */
+    .comando-rosa-claro { background: #FFB5E7; color: #29232d; text-shadow: none; } /* Rosa claro - Dois chutes */
+    .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; } /* Laranja - G-Guard 1 */
+    .comando-marrom { background: #94612A; } /* Marrom - G-Guard 2 */
 
     @media(max-width:650px) {
       .comandos-faixa {
@@ -219,18 +221,19 @@
            <span>
         </div>
         
+        <!-- Botões com as cores e a ordem exatas da lista -->
         <div class="comandos-faixa" aria-label="Códigos das cores">
           <div class="comando comando-roxo">SR</div>
           <div class="comando comando-vermelho">SM</div>
-          <div class="comando comando-vinho">SF</div>
-          <div class="comando comando-branco">2 S</div>
+          <div class="comando comando-vinho-arroxeado">SF</div>
           <div class="comando comando-verde">CR</div>
-          <div class="comando comando-marrom">CM</div>
+          <div class="comando comando-vinho">CM</div>
           <div class="comando comando-amarelo">CF</div>
-          <div class="comando comando-rosa">2 C</div>
-          <div class="comando comando-rosa-claro">S+C</div>
+          <div class="comando comando-rosa-escuro">S+C</div>
+          <div class="comando comando-branco">2 S</div>
+          <div class="comando comando-rosa-claro">2 C</div>
           <div class="comando comando-laranja">AUTO S</div>
-          <div class="comando comando-marrom-escuro">AUTO C</div>
+          <div class="comando comando-marrom">AUTO C</div>
         </div>
       </div>
     </section>
@@ -284,7 +287,7 @@
         <div style="padding: 20px; background: #080a10; border: 1px solid #34394b; border-radius: 8px; text-align: center;">
           <span style="color: #9da8bd; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Entre em contato / Doe via PIX:</span>
           
-          <!-- E-mail corrigido para não vazar no celular -->
+          <!-- E-mail protegido para não vazar no celular -->
           <a href="mailto:Glaysonmestre2013@gmail.com" style="color: #ffffff; font-size: 20px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; transition: 0.3s; word-break: break-all; display: inline-block; max-width: 100%;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#ffffff'">
             Glaysonmestre2013@gmail.com
           </a>
