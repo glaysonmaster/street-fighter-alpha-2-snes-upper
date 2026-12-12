@@ -57,9 +57,19 @@
       text-align: center;
     }
 
+    /* NOVO QUADRO SÓ PARA A LEGENDA */
+    .caixa-legenda {
+      margin-top: 30px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      background: #080a10;
+      text-align: center;
+      border-radius: 8px;
+    }
+
     .comandos-legenda {
       width: 100%;
-      margin: 20px auto 18px;
+      margin: 0 auto;
       text-align: center;
       color: #cbd2e2;
       font-size: clamp(12px, 1vw, 15px);
@@ -69,15 +79,17 @@
     .comandos-legenda b { color: #fff; font-weight: 800; }
     .comandos-legenda span { color: #77839a; padding: 0 4px; }
     
+    /* LAYOUT DE CARTAS SOBREPOSTAS */
     .comandos-faixa {
       width: 100%;
       max-width: 100%;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(11, minmax(0, 1fr));
-      gap: clamp(6px, 1vw, 12px);
+      margin: 30px auto 20px;
+      display: flex;
+      justify-content: center;
       align-items: center;
+      padding: 0 20px;
     }
+    
     .comando {
       height: clamp(42px, 4.2vw, 58px);
       min-width: 0;
@@ -91,34 +103,68 @@
       line-height: 1;
       letter-spacing: 1px;
       border: 1px solid rgba(0,0,0,0.2);
-      /* Efeito 3D mantido */
       box-shadow: inset 0 3px 0 rgba(255,255,255,0.3), 
                   inset 0 -4px 0 rgba(0,0,0,0.2),
                   0 4px 6px rgba(0,0,0,0.3);
       text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+      
+      margin-left: -25px; 
+      position: relative;
+      
+      padding-left: 35px; 
+      padding-right: 15px;
+      flex: 1; 
+      max-width: 110px; 
     }
-    
-    /* Cores EXATAS com os códigos HEX que você mandou */
-    .comando-roxo { background: #63209A; } /* Roxo - Soco fraco */
-    .comando-vermelho { background: #DC1515; } /* Vermelho - Soco médio */
-    .comando-vinho-arroxeado { background: #9431C5; } /* Vinho arroxeado - Soco forte */
-    .comando-verde { background: #239C31; } /* Verde - Chute fraco */
-    .comando-vinho { background: #691594; } /* Vinho - Chute médio */
-    .comando-amarelo { background: #EDCF19; color: #29232d; text-shadow: none; } /* Amarelo - Chute forte */
-    .comando-rosa-escuro { background: #D65A9C; } /* Rosa escuro - Soco + chute */
-    .comando-branco { background: #FFFFFF; color: #29232d; text-shadow: none; } /* Branco - Dois socos */
-    .comando-rosa-claro { background: #FFB5E7; color: #29232d; text-shadow: none; } /* Rosa claro - Dois chutes */
-    .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; } /* Laranja - G-Guard 1 */
-    .comando-marrom { background: #94612A; } /* Marrom - G-Guard 2 */
 
-    @media(max-width:650px) {
+    .comando:first-child {
+      margin-left: 0;
+      padding-left: 15px; 
+      z-index: 11;
+    }
+
+    .comando:nth-child(1) { z-index: 11; }
+    .comando:nth-child(2) { z-index: 10; }
+    .comando:nth-child(3) { z-index: 9; }
+    .comando:nth-child(4) { z-index: 8; }
+    .comando:nth-child(5) { z-index: 7; }
+    .comando:nth-child(6) { z-index: 6; }
+    .comando:nth-child(7) { z-index: 5; }
+    .comando:nth-child(8) { z-index: 4; }
+    .comando:nth-child(9) { z-index: 3; }
+    .comando:nth-child(10) { z-index: 2; }
+    .comando:nth-child(11) { z-index: 1; }
+
+    .comando-roxo { background: #63209A; }
+    .comando-vermelho { background: #DC1515; }
+    .comando-vinho-arroxeado { background: #9431C5; }
+    .comando-verde { background: #239C31; }
+    .comando-vinho { background: #691594; }
+    .comando-amarelo { background: #EDCF19; color: #29232d; text-shadow: none; }
+    .comando-rosa-escuro { background: #D65A9C; }
+    .comando-branco { background: #FFFFFF; color: #29232d; text-shadow: none; }
+    .comando-rosa-claro { background: #FFB5E7; color: #29232d; text-shadow: none; }
+    .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; }
+    .comando-marrom { background: #94612A; }
+
+    @media(max-width:800px) {
       .comandos-faixa {
-        width: 100%;
+        display: grid;
         grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 8px;
+        gap: 10px;
+        margin-top: 20px;
+        padding: 0;
       }
-      .comando { height: 46px; font-size: 18px; }
-      .comandos-legenda { text-align: left; }
+      .comando {
+        width: 100%;
+        height: 46px;
+        margin-left: 0;
+        border-radius: 8px;
+        font-size: 18px;
+        padding: 0; 
+        justify-content: center;
+        max-width: none;
+      }
     }
 
     .galeria-prints {
@@ -206,22 +252,24 @@
         <h2>Modificações de cores</h2>
         <p>Prévia das aparências no jogo</p>
       </div>
+
+      <!-- QUADRO SÓ DO TEXTO -->
+      <div class="caixa-legenda">
+        <div class="comandos-legenda" aria-label="Legenda dos comandos">
+          <p><b>SR</b> = Soco fraco <span>·</span> <b>SM</b> = Soco médio <span>·</span> <b>SF</b> = Soco forte</p>
+           <span>·</span> <b>CR</b> = Chute fraco <span>·</span> <b>CM</b> = Chute médio <span>·</span> <b>CF</b> = Chute forte</p>
+           <span>
+        </div>
+      </div>
       
+      <!-- QUADRO DO SHIN AKUMA -->
       <div class="caixa-shin">
         <h3 class="titulo-shin">Shin Akuma</h3>
 
         <div class="shin-banner" style="text-align: center; padding: 10px 0;">
           <img src="assets/shin akuma.png" alt="Shin Akuma com várias variações de cores" style="max-width: 600px; width: 100%; height: auto; margin: 0 auto; display: block;">
         </div>
-
-        <!-- Exatamente o texto que você deixou -->
-        <div class="comandos-legenda" aria-label="Legenda dos comandos">
-          <p><b>SR</b> = Soco fraco <span>·</span> <b>SM</b> = Soco médio <span>·</span> <b>SF</b> = Soco forte</p>
-           <span>·</span> <b>CR</b> = Chute fraco <span>·</span> <b>CM</b> = Chute médio <span>·</span> <b>CF</b> = Chute forte</p>
-           <span>
-        </div>
         
-        <!-- Botões com as cores e a ordem exatas da lista -->
         <div class="comandos-faixa" aria-label="Códigos das cores">
           <div class="comando comando-roxo">SR</div>
           <div class="comando comando-vermelho">SM</div>
@@ -238,7 +286,6 @@
       </div>
     </section>
 
-    <!-- Seção 2: Unlock e Prints -->
     <section class="about" style="margin-top: 20px;">
       <div class="unlock" style="margin-top: 0;">
         <strong>Como habilitar Shin Akuma</strong>
@@ -257,7 +304,6 @@
       </div>
     </section>
 
-    <!-- Nova Seção: Barra X -->
     <section class="about" id="barra-x">
       <div class="eyebrow">PERSONAGENS STREET FIGHTER</div>
       <h2>Nova Barra X</h2>
@@ -269,12 +315,10 @@
       </div>
     </section>
 
-    <!-- SEÇÃO SOBRE -->
     <section class="about" id="sobre" style="margin-top: 30px;">
       <div class="eyebrow">APOIE O PROJETO</div>
       <h2>Sobre mim e o projeto</h2>
       
-      <!-- Caixa de Doação e Contato -->
       <div style="margin: 0 auto; max-width: 700px; display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
         
         <div style="padding: 20px; background: #1b2233; border: 1px dashed var(--gold); border-radius: 8px; text-align: center;">
@@ -287,7 +331,6 @@
         <div style="padding: 20px; background: #080a10; border: 1px solid #34394b; border-radius: 8px; text-align: center;">
           <span style="color: #9da8bd; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px;">Entre em contato / Doe via PIX:</span>
           
-          <!-- E-mail protegido para não vazar no celular -->
           <a href="mailto:Glaysonmestre2013@gmail.com" style="color: #ffffff; font-size: 20px; font-weight: bold; text-decoration: none; letter-spacing: 0.5px; transition: 0.3s; word-break: break-all; display: inline-block; max-width: 100%;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='#ffffff'">
             Glaysonmestre2013@gmail.com
           </a>
