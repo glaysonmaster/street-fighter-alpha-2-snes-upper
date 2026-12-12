@@ -20,6 +20,15 @@
     
     .hero{max-width:1120px;margin:auto;padding:62px 24px 38px;display:flex;flex-direction:column;align-items:center;text-align:center}
     .eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold;margin-bottom:16px}
+    
+    /* AQUI ESTÁ O AJUSTE DO SEU NOME */
+    .nome-autor {
+      font-size: 24px; /* Aumentei o tamanho */
+      letter-spacing: 2px;
+      color: #fff; /* Cor branca para destacar mais */
+      margin-bottom: 20px;
+    }
+
     .hero-title-img{display:block;width:100%;max-width:300px;height:auto;margin:10px 0 20px;image-rendering:pixelated}
     .lead{color:#b9c2d3;line-height:1.7;max-width:700px;font-size:15px;margin:0 auto}
     
@@ -57,7 +66,6 @@
       text-align: center;
     }
 
-    /* NOVO QUADRO SÓ PARA A LEGENDA */
     .caixa-legenda {
       margin-top: 30px;
       padding: 20px;
@@ -79,7 +87,6 @@
     .comandos-legenda b { color: #fff; font-weight: 800; }
     .comandos-legenda span { color: #77839a; padding: 0 4px; }
     
-    /* LAYOUT DE CARTAS SOBREPOSTAS */
     .comandos-faixa {
       width: 100%;
       max-width: 100%;
@@ -241,16 +248,18 @@
   </header>
 
   <section class="hero" id="inicio">
-    <div class="eyebrow">FAN PROJECT · SUPER NINTENDO</div>
+    <!-- AQUI ESTÁ A CLASSE NOVA APLICADA -->
+    <div class="eyebrow nome-autor">Glaysonmestre</div>
+    
     <img class="hero-title-img" src="assets/sfa2.png" alt="Street Fighter Alpha 2 SNES — título do projeto">
-    <p class="lead">Um projeto de fãs dedicado a mostrar as modificações visuais feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você vai encontrar prints, vídeos e alterações de cores dos personagens.</p>
+    <p class="lead">Um projeto de um fãs dedicado a mostrar as modificações visuais feitas em Street Fighter Alpha 2 para Super Nintendo. Aqui você vai encontrar prints, vídeos e alterações de cores dos personagens.</p>
   </section>
 
   <main>
     <section id="modificacoes">
       <div class="section-head">
         <h2>Modificações de cores</h2>
-        <p>Prévia das aparências no jogo</p>
+        <p>Prévia das modificações no jogo</p>
       </div>
 
       <!-- QUADRO SÓ DO TEXTO -->
