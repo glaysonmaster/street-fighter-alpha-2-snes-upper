@@ -192,6 +192,25 @@
       opacity: 0.8;
     }
 
+    /* ESTILO DOS VÍDEOS */
+    .video-player {
+      width: 100%;
+      max-width: 480px; /* Um pouquinho maior que as imagens de 180px */
+      aspect-ratio: 16 / 9; /* Mantém o formato widescreen do YouTube */
+      margin: 20px auto;
+      border: 1px solid var(--line);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+      border-radius: 6px;
+      background: #000;
+    }
+    .video-player iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      border-radius: 6px;
+    }
+
     .modal {
       display: none; 
       position: fixed;
@@ -248,7 +267,6 @@
   </header>
 
   <section class="hero" id="inicio">
-    <!-- AQUI ESTÁ A CLASSE NOVA APLICADA -->
     <div class="eyebrow nome-autor">Glaysonmestre</div>
     
     <img class="hero-title-img" src="assets/sfa2.png" alt="Street Fighter Alpha 2 SNES — título do projeto">
@@ -300,6 +318,11 @@
         <strong>Como habilitar Shin Akuma</strong>
         <p>Na tela de seleção, coloque o cursor no Akuma e pressione <kbd>START</kbd> cinco vezes para habilitar Shin Akuma.</p>
         
+        <!-- VÍDEO 1: Como habilitar -->
+        <div class="video-player">
+          <iframe src="https://www.youtube.com/embed/XUB_hOkCOkM" title="Como habilitar Shin Akuma" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
         <div class="galeria-prints">
           <img src="assets/screen1.png" alt="Print da tela de seleção" onclick="abrirModal(this.src)">
           <img src="assets/04.png" alt="Print 04" onclick="abrirModal(this.src)">
@@ -317,6 +340,11 @@
       <div class="eyebrow">PERSONAGENS STREET FIGHTER</div>
       <h2>Nova Barra X</h2>
       
+      <!-- VÍDEO 2: Nova Barra X -->
+      <div class="video-player">
+        <iframe src="https://www.youtube.com/embed/sns4m9ruPuc" title="Nova Barra X" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
       <div class="galeria-prints" style="margin-top: 25px;">
         <img src="assets/kenz2.png" alt="Personagem Ken" onclick="abrirModal(this.src)">
         <img src="assets/kenx.png" alt="Personagem Ken X" onclick="abrirModal(this.src)">
