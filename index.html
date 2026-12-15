@@ -21,11 +21,10 @@
     .hero{max-width:1120px;margin:auto;padding:62px 24px 38px;display:flex;flex-direction:column;align-items:center;text-align:center}
     .eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:bold;margin-bottom:16px}
     
-    /* AQUI ESTÁ O AJUSTE DO SEU NOME */
     .nome-autor {
-      font-size: 24px; /* Aumentei o tamanho */
+      font-size: 24px;
       letter-spacing: 2px;
-      color: #fff; /* Cor branca para destacar mais */
+      color: #fff;
       margin-bottom: 20px;
     }
 
@@ -142,6 +141,7 @@
     .comando:nth-child(10) { z-index: 2; }
     .comando:nth-child(11) { z-index: 1; }
 
+    /* CORES DO SHIN AKUMA */
     .comando-roxo { background: #63209A; }
     .comando-vermelho { background: #DC1515; }
     .comando-vinho-arroxeado { background: #9431C5; }
@@ -153,6 +153,17 @@
     .comando-rosa-claro { background: #FFB5E7; color: #29232d; text-shadow: none; }
     .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; }
     .comando-marrom { background: #94612A; }
+
+    /* CORES DO AKUMA NORMAL (NOVO PAINEL) */
+    .comando-cinza-azulado { background: #4A5568; }
+    .comando-vermelho-akuma { background: #B71C1C; }
+    .comando-cinza-claro { background: #A0AEC0; color: #1a1a1a; text-shadow: none; }
+    .comando-azul { background: #0277BD; }
+    .comando-verde-akuma { background: #2E7D32; }
+    .comando-branco-akuma { background: #FFFFFF; color: #1a1a1a; text-shadow: none; }
+    .comando-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
+    .comando-magenta { background: #8E24AA; }
+    .comando-azul-escuro { background: #37474F; }
 
     @media(max-width:800px) {
       .comandos-faixa {
@@ -192,11 +203,10 @@
       opacity: 0.8;
     }
 
-    /* ESTILO DOS VÍDEOS */
     .video-player {
       width: 100%;
-      max-width: 480px; /* Um pouquinho maior que as imagens de 180px */
-      aspect-ratio: 16 / 9; /* Mantém o formato widescreen do YouTube */
+      max-width: 480px;
+      aspect-ratio: 16 / 9;
       margin: 20px auto;
       border: 1px solid var(--line);
       box-shadow: 0 5px 15px rgba(0,0,0,0.5);
@@ -209,6 +219,54 @@
       border: none;
       display: block;
       border-radius: 6px;
+    }
+
+    .botao-mais-cores {
+      display: block;
+      margin: 25px auto 0;
+      padding: 12px 30px;
+      background: var(--red);
+      color: #fff;
+      font-weight: bold;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+    .botao-mais-cores:hover {
+      background: #c01e2d;
+    }
+
+    .painel-mais-cores {
+      display: none;
+      margin-top: 30px;
+      padding: 25px;
+      border: 1px solid var(--line);
+      background: #111725;
+      text-align: center;
+      border-radius: 8px;
+    }
+    .painel-mais-cores.aberto {
+      display: block;
+    }
+    .painel-mais-cores h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px;
+      color: var(--gold);
+      margin: 0 0 15px 0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .painel-mais-cores img {
+      max-width: 600px;
+      width: 100%;
+      height: auto;
+      margin: 0 auto 20px;
+      display: block;
     }
 
     .modal {
@@ -280,7 +338,6 @@
         <p>Prévia das modificações no jogo</p>
       </div>
 
-      <!-- QUADRO SÓ DO TEXTO -->
       <div class="caixa-legenda">
         <div class="comandos-legenda" aria-label="Legenda dos comandos">
           <p><b>SR</b> = Soco fraco <span>·</span> <b>SM</b> = Soco médio <span>·</span> <b>SF</b> = Soco forte</p>
@@ -289,7 +346,6 @@
         </div>
       </div>
       
-      <!-- QUADRO DO SHIN AKUMA -->
       <div class="caixa-shin">
         <h3 class="titulo-shin">Shin Akuma</h3>
 
@@ -310,6 +366,27 @@
           <div class="comando comando-laranja">AUTO S</div>
           <div class="comando comando-marrom">AUTO C</div>
         </div>
+
+        <button class="botao-mais-cores" onclick="togglePainel()">MAIS CORES</button>
+
+        <div id="painelMaisCores" class="painel-mais-cores">
+          <h3>Akuma</h3>
+          <img src="assets/akuma normal.png" alt="Akuma com várias variações de cores">
+          
+          <div class="comandos-faixa">
+            <div class="comando comando-cinza-azulado">SR</div>
+            <div class="comando comando-vermelho-akuma">SM</div>
+            <div class="comando comando-cinza-claro">SF</div>
+            <div class="comando comando-azul">CR</div>
+            <div class="comando comando-verde-akuma">CM</div>
+            <div class="comando comando-branco-akuma">CF</div>
+            <div class="comando comando-cafe">S+C</div>
+            <div class="comando comando-magenta">2 S</div>
+            <div class="comando comando-azul-escuro">2 C</div>
+            <div class="comando comando-laranja">AUTO S</div>
+            <div class="comando comando-marrom">AUTO C</div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -318,7 +395,6 @@
         <strong>Como habilitar Shin Akuma</strong>
         <p>Na tela de seleção, coloque o cursor no Akuma e pressione <kbd>START</kbd> cinco vezes para habilitar Shin Akuma.</p>
         
-        <!-- VÍDEO 1: Como habilitar -->
         <div class="video-player">
           <iframe src="https://www.youtube-nocookie.com/embed/XUB_hOkCOkM?rel=0" title="Como habilitar Shin Akuma" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
@@ -340,7 +416,6 @@
       <div class="eyebrow">PERSONAGENS STREET FIGHTER</div>
       <h2>Nova Barra X</h2>
       
-      <!-- VÍDEO 2: Nova Barra X -->
       <div class="video-player">
         <iframe src="https://www.youtube-nocookie.com/embed/sns4m9ruPuc?rel=0" title="Nova Barra X" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
@@ -409,6 +484,11 @@
         fecharModal();
       }
     });
+
+    function togglePainel() {
+      const painel = document.getElementById("painelMaisCores");
+      painel.classList.toggle("aberto");
+    }
   </script>
 </body>
 </html>
