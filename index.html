@@ -154,16 +154,27 @@
     .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; }
     .comando-marrom { background: #94612A; }
 
-    /* CORES DO AKUMA NORMAL (NOVO PAINEL) */
-    .comando-cinza-azulado { background: #4A5568; }
-    .comando-vermelho-akuma { background: #B71C1C; }
-    .comando-cinza-claro { background: #A0AEC0; color: #1a1a1a; text-shadow: none; }
-    .comando-azul { background: #0277BD; }
-    .comando-verde-akuma { background: #2E7D32; }
-    .comando-branco-akuma { background: #FFFFFF; color: #1a1a1a; text-shadow: none; }
-    .comando-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
-    .comando-magenta { background: #8E24AA; }
-    .comando-azul-escuro { background: #37474F; }
+    /* CORES DO AKUMA NORMAL (ORDEM CORRETA) */
+    .comando-ak-azul-acinzentado { background: #5C6B7A; }
+    .comando-ak-vermelho { background: #DC1515; }
+    .comando-ak-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
+    .comando-ak-verde { background: #2E7D32; }
+    .comando-ak-azul-claro { background: #4FC3F7; color: #1a1a1a; text-shadow: none; }
+    .comando-ak-vinho { background: #6A1B3D; }
+    .comando-ak-cinza-azulado { background: #4A5568; }
+    .comando-ak-branco { background: #FFFFFF; color: #1a1a1a; text-shadow: none; }
+    .comando-ak-cinza { background: #9E9E9E; color: #1a1a1a; text-shadow: none; }
+
+    /* CORES DO EVIL RYU */
+    .comando-er-azul-acinzentado { background: #5C6B7A; }
+    .comando-er-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
+    .comando-er-azul-claro { background: #4FC3F7; color: #1a1a1a; text-shadow: none; }
+    .comando-er-amarelo-mostarda { background: #D4A017; color: #1a1a1a; text-shadow: none; }
+    .comando-er-verde { background: #2E7D32; }
+    .comando-er-vermelho { background: #B71C1C; }
+    .comando-er-azul-intenso { background: #0D47A1; }
+    .comando-er-roxo { background: #6A1B9A; }
+    .comando-er-magenta { background: #D81B60; }
 
     @media(max-width:800px) {
       .comandos-faixa {
@@ -371,20 +382,35 @@
 
         <div id="painelMaisCores" class="painel-mais-cores">
           <h3>Akuma</h3>
-          <img src="assets/akuma normal.png" alt="Akuma com várias variações de cores">
+          <img src="assets/akuma.png" alt="Akuma com várias variações de cores">
           
           <div class="comandos-faixa">
-            <div class="comando comando-cinza-azulado">SR</div>
-            <div class="comando comando-vermelho-akuma">SM</div>
-            <div class="comando comando-cinza-claro">SF</div>
-            <div class="comando comando-azul">CR</div>
-            <div class="comando comando-verde-akuma">CM</div>
-            <div class="comando comando-branco-akuma">CF</div>
-            <div class="comando comando-cafe">S+C</div>
-            <div class="comando comando-magenta">2 S</div>
-            <div class="comando comando-azul-escuro">2 C</div>
+            <div class="comando comando-ak-azul-acinzentado">SR</div>
+            <div class="comando comando-ak-vermelho">SM</div>
+            <div class="comando comando-ak-cafe">SF</div>
+            <div class="comando comando-ak-verde">CR</div>
+            <div class="comando comando-ak-azul-claro">CM</div>
+            <div class="comando comando-ak-vinho">CF</div>
+            <div class="comando comando-ak-cinza-azulado">S+C</div>
+            <div class="comando comando-ak-branco">2 S</div>
+            <div class="comando comando-ak-cinza">2 C</div>
             <div class="comando comando-laranja">AUTO S</div>
             <div class="comando comando-marrom">AUTO C</div>
+          </div>
+
+          <!-- EVIL RYU -->
+          <h3 style="margin-top: 40px;">Evil Ryu</h3>
+          <img src="assets/evil-ryu.png" alt="Evil Ryu com várias variações de cores">
+          <div class="comandos-faixa">
+            <div class="comando comando-er-azul-acinzentado">SR</div>
+            <div class="comando comando-er-cafe">SM</div>
+            <div class="comando comando-er-azul-claro">SF</div>
+            <div class="comando comando-er-amarelo-mostarda">CR</div>
+            <div class="comando comando-er-verde">CM</div>
+            <div class="comando comando-er-vermelho">CF</div>
+            <div class="comando comando-er-azul-intenso">2 S</div>
+            <div class="comando comando-er-roxo">2 C</div>
+            <div class="comando comando-er-magenta">S+C</div>
           </div>
         </div>
       </div>
@@ -414,16 +440,25 @@
 
     <section class="about" id="barra-x">
       <div class="eyebrow">PERSONAGENS STREET FIGHTER</div>
-      <h2>Nova Barra X</h2>
+      <h2>Nova barras e barra versão arcade funcionando 100%</h2>
       
       <div class="video-player">
         <iframe src="https://www.youtube-nocookie.com/embed/sns4m9ruPuc?rel=0" title="Nova Barra X" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
 
       <div class="galeria-prints" style="margin-top: 25px;">
-        <img src="assets/kenz2.png" alt="Personagem Ken" onclick="abrirModal(this.src)">
-        <img src="assets/kenx.png" alt="Personagem Ken X" onclick="abrirModal(this.src)">
-        <img src="assets/kenz1.png" alt="Personagem Ken 1" onclick="abrirModal(this.src)">
+        <img src="assets/19.png" alt="Print 19" onclick="abrirModal(this.src)">
+        <img src="assets/20.png" alt="Print 20" onclick="abrirModal(this.src)">
+        <img src="assets/21.png" alt="Print 21" onclick="abrirModal(this.src)">
+        <img src="assets/22.png" alt="Print 22" onclick="abrirModal(this.src)">
+        <img src="assets/7.png" alt="Print 7" onclick="abrirModal(this.src)">
+        <img src="assets/8.png" alt="Print 8" onclick="abrirModal(this.src)">
+        <img src="assets/9.png" alt="Print 9" onclick="abrirModal(this.src)">
+        <img src="assets/10.png" alt="Print 10" onclick="abrirModal(this.src)">
+        <img src="assets/11.png" alt="Print 11" onclick="abrirModal(this.src)">
+        <img src="assets/16.png" alt="Print 16" onclick="abrirModal(this.src)">
+        <img src="assets/17.png" alt="Print 17" onclick="abrirModal(this.src)">
+        <img src="assets/18.png" alt="Print 18" onclick="abrirModal(this.src)">
       </div>
     </section>
 
