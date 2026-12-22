@@ -14,7 +14,19 @@
     html{scroll-behavior:smooth}
     body{margin:0;background:radial-gradient(ellipse at 50% -15%,#29243b 0,#101421 42%,var(--bg) 78%);color:#f4f5fa;font-family:Arial,Helvetica,sans-serif}
     
-    .topbar{min-height:68px;border-bottom:1px solid #34394b;background:#080a10ef;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
+    .topbar{
+      min-height:68px;
+      border-bottom:1px solid #34394b;
+      background:#080a10ef;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 max(5vw,20px);
+      position:sticky;
+      top:0;
+      z-index:100;
+      backdrop-filter:blur(10px)
+    }
     .brand{font-weight:900;letter-spacing:1.5px;font-size:18px}.brand b{color:var(--red)}
     .nav{display:flex;gap:26px;align-items:center;font-size:12px;font-weight:bold;letter-spacing:1px}.nav a{text-decoration:none;color:#cbd2e2}.nav a:hover{color:var(--gold)}
     
@@ -32,8 +44,33 @@
     .lead{color:#b9c2d3;line-height:1.7;max-width:700px;font-size:15px;margin:0 auto}
     
     main{max-width:1120px;margin:auto;padding:0 24px 64px}
-    .section-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px;margin:10px 0 20px}
-    h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}.section-head p{margin:0;color:var(--muted);font-size:12px}
+    
+    /* BARRA DE TÍTULO DA SEÇÃO COM GIF NA DIREITA */
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      border-bottom:1px solid var(--line);
+      padding-bottom:15px;
+      margin:10px 0 20px;
+    }
+    .section-head h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}
+    .section-head p{margin:0;color:var(--muted);font-size:12px}
+    
+    /* COLUNA DA DIREITA (GIF + TEXTO) */
+    .section-head-direita{
+      display:flex;
+      flex-direction:column;
+      align-items:flex-end;
+      gap:5px;
+    }
+    .gif-topo{
+      width:120px;
+      height:100px;
+      object-fit:contain;
+      display:block;
+      image-rendering:pixelated;
+    }
     
     .titulo-shin {
       font-family: 'Bebas Neue', sans-serif;
@@ -55,7 +92,16 @@
     footer{border-top:1px solid var(--line);padding:25px;text-align:center;color:#7f8aa1;font-size:11px;letter-spacing:1px}
     
     @media(max-width:900px){.hero{padding-top:44px}}
-    @media(max-width:600px){.topbar{padding:12px 14px;gap:12px;flex-wrap:wrap}.brand{font-size:14px}.nav{gap:14px;font-size:10px}.hero{padding:40px 18px 30px}main{padding-left:14px;padding-right:14px}.section-head{display:block}.section-head p{margin-top:8px}}
+    @media(max-width:600px){
+      .topbar{padding:12px 14px;gap:12px;flex-wrap:wrap}
+      .brand{font-size:14px}
+      .nav{gap:14px;font-size:10px}
+      .hero{padding:40px 18px 30px}
+      main{padding-left:14px;padding-right:14px}
+      .section-head{display:block}
+      .section-head p{margin-top:8px}
+      .section-head-direita{align-items:flex-start;margin-top:10px}
+    }
 
     .caixa-shin {
       margin-top: 20px;
@@ -94,6 +140,8 @@
       justify-content: center;
       align-items: center;
       padding: 0 20px;
+      position: relative;
+      z-index: 1;
     }
     
     .comando {
@@ -126,7 +174,6 @@
     .comando:first-child {
       margin-left: 0;
       padding-left: 15px; 
-      z-index: 11;
     }
 
     .comando:nth-child(1) { z-index: 11; }
@@ -141,7 +188,6 @@
     .comando:nth-child(10) { z-index: 2; }
     .comando:nth-child(11) { z-index: 1; }
 
-    /* CORES DO SHIN AKUMA */
     .comando-roxo { background: #63209A; }
     .comando-vermelho { background: #DC1515; }
     .comando-vinho-arroxeado { background: #9431C5; }
@@ -154,7 +200,6 @@
     .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; }
     .comando-marrom { background: #94612A; }
 
-    /* CORES DO AKUMA NORMAL */
     .comando-ak-azul-acinzentado { background: #5C6B7A; }
     .comando-ak-vermelho { background: #DC1515; }
     .comando-ak-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
@@ -165,7 +210,6 @@
     .comando-ak-branco { background: #FFFFFF; color: #1a1a1a; text-shadow: none; }
     .comando-ak-cinza { background: #9E9E9E; color: #1a1a1a; text-shadow: none; }
 
-    /* CORES DO EVIL RYU */
     .comando-er-azul-acinzentado { background: #5C6B7A; }
     .comando-er-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
     .comando-er-azul-claro { background: #4FC3F7; color: #1a1a1a; text-shadow: none; }
@@ -344,12 +388,15 @@
 
   <main>
     <section id="modificacoes">
+      
       <div class="section-head">
         <h2>Modificações de cores</h2>
-        <p>Prévia das modificações no jogo</p>
+        <div class="section-head-direita">
+          <img src="assets/sodonm.gif" alt="Animação" class="gif-topo">
+          <p>Prévia das modificações no jogo</p>
+        </div>
       </div>
 
-      <!-- CAMPO DOS GOLPES (LEGENDA) -->
       <div class="caixa-legenda">
         <div class="comandos-legenda" aria-label="Legenda dos comandos">
           <p><b>SR</b> = Soco fraco <span>·</span> <b>SM</b> = Soco médio <span>·</span> <b>SF</b> = Soco forte</p>
@@ -358,11 +405,11 @@
         </div>
       </div>
 
-      <!-- NOVO CAMPO: NOVOS GOLPES, NOVOS PERSONAGENS, NOVOS ESPECIAIS -->
       <div class="caixa-legenda" style="margin-top: 20px;">
         <div class="eyebrow" style="margin-bottom: 10px;">NOVIDADES</div>
-        <h2 style="margin-bottom: 20px;">Novos golpes, novos personagens, novos especiais</h2>
+        <h2 style="margin-bottom: 20px;">Novos golpes, novos personagens, novos especiais e novas telas</h2>
         <div class="galeria-prints">
+          <img src="assets/telaintro1.png" alt="Nova tela de intro" onclick="abrirModal(this.src)">
           <img src="assets/90.png" alt="Novo golpe 90" onclick="abrirModal(this.src)">
           <img src="assets/91.png" alt="Novo golpe 91" onclick="abrirModal(this.src)">
           <img src="assets/92.png" alt="Novo golpe 92" onclick="abrirModal(this.src)">
@@ -373,7 +420,6 @@
         </div>
       </div>
       
-      <!-- QUADRO DO SHIN AKUMA -->
       <div class="caixa-shin">
         <h3 class="titulo-shin">Shin Akuma</h3>
 
@@ -415,7 +461,6 @@
             <div class="comando comando-marrom">AUTO C</div>
           </div>
 
-          <!-- EVIL RYU -->
           <h3 style="margin-top: 40px;">Evil Ryu</h3>
           <img src="assets/evil-ryu.png" alt="Evil Ryu com várias variações de cores">
           <div class="comandos-faixa">
