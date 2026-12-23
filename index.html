@@ -45,7 +45,6 @@
     
     main{max-width:1120px;margin:auto;padding:0 24px 64px}
     
-    /* BARRA DE TÍTULO DA SEÇÃO COM GIF NA DIREITA */
     .section-head{
       display:flex;
       align-items:flex-end;
@@ -57,7 +56,6 @@
     .section-head h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:1px}
     .section-head p{margin:0;color:var(--muted);font-size:12px}
     
-    /* COLUNA DA DIREITA (GIF + TEXTO) */
     .section-head-direita{
       display:flex;
       flex-direction:column;
@@ -409,6 +407,10 @@
         <div class="eyebrow" style="margin-bottom: 10px;">NOVIDADES</div>
         <h2 style="margin-bottom: 20px;">Novos golpes, novos personagens, novos especiais e novas telas</h2>
         <div class="galeria-prints">
+          <!-- AS 3 IMAGENS NOVAS ENTRAM AQUI ANTES DAS OUTRAS -->
+          <img src="assets/nova-tela-1.png" alt="Nova tela 1" onclick="abrirModal(this.src)">
+          <img src="assets/nova-tela-2.png" alt="Nova tela 2" onclick="abrirModal(this.src)">
+          <img src="assets/nova-tela-3.png" alt="Nova tela 3" onclick="abrirModal(this.src)">
           <img src="assets/telaintro1.png" alt="Nova tela de intro" onclick="abrirModal(this.src)">
           <img src="assets/90.png" alt="Novo golpe 90" onclick="abrirModal(this.src)">
           <img src="assets/91.png" alt="Novo golpe 91" onclick="abrirModal(this.src)">
