@@ -186,6 +186,7 @@
     .comando:nth-child(10) { z-index: 2; }
     .comando:nth-child(11) { z-index: 1; }
 
+    /* CORES DO SHIN AKUMA */
     .comando-roxo { background: #63209A; }
     .comando-vermelho { background: #DC1515; }
     .comando-vinho-arroxeado { background: #9431C5; }
@@ -198,6 +199,7 @@
     .comando-laranja { background: #FFA529; color: #29232d; text-shadow: none; }
     .comando-marrom { background: #94612A; }
 
+    /* CORES DO AKUMA NORMAL */
     .comando-ak-azul-acinzentado { background: #5C6B7A; }
     .comando-ak-vermelho { background: #DC1515; }
     .comando-ak-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
@@ -208,6 +210,7 @@
     .comando-ak-branco { background: #FFFFFF; color: #1a1a1a; text-shadow: none; }
     .comando-ak-cinza { background: #9E9E9E; color: #1a1a1a; text-shadow: none; }
 
+    /* CORES DO EVIL RYU */
     .comando-er-azul-acinzentado { background: #5C6B7A; }
     .comando-er-cafe { background: #C8B59A; color: #1a1a1a; text-shadow: none; }
     .comando-er-azul-claro { background: #4FC3F7; color: #1a1a1a; text-shadow: none; }
@@ -217,6 +220,17 @@
     .comando-er-azul-intenso { background: #0D47A1; }
     .comando-er-roxo { background: #6A1B9A; }
     .comando-er-magenta { background: #D81B60; }
+
+    /* CORES DO EVIL KEN */
+    .comando-ek-ferrugem-claro { background: #D2691E; color: #1a1a1a; text-shadow: none; }
+    .comando-ek-verde-azulado { background: #008080; }
+    .comando-ek-mostarda-escuro { background: #B8860B; color: #1a1a1a; text-shadow: none; }
+    .comando-ek-vermelho { background: #DC1515; }
+    .comando-ek-verde-oliva { background: #556B2F; }
+    .comando-ek-roxo { background: #6A1B9A; }
+    .comando-ek-azul-marinho { background: #0D2B5E; }
+    .comando-ek-cinza { background: #9E9E9E; color: #1a1a1a; text-shadow: none; }
+    .comando-ek-vinho { background: #6A1B3D; }
 
     @media(max-width:800px) {
       .comandos-faixa {
@@ -251,6 +265,7 @@
       border: 1px solid #293149;
       cursor: zoom-in;
       transition: opacity 0.3s;
+      display: block;
     }
     .galeria-prints img:hover {
       opacity: 0.8;
@@ -407,18 +422,17 @@
         <div class="eyebrow" style="margin-bottom: 10px;">NOVIDADES</div>
         <h2 style="margin-bottom: 20px;">Novos golpes, novos personagens, novos especiais e novas telas</h2>
         <div class="galeria-prints">
-          <!-- AS 3 IMAGENS NOVAS ENTRAM AQUI ANTES DAS OUTRAS -->
-          <img src="assets/nova-tela-1.png" alt="Nova tela 1" onclick="abrirModal(this.src)">
-          <img src="assets/nova-tela-2.png" alt="Nova tela 2" onclick="abrirModal(this.src)">
-          <img src="assets/nova-tela-3.png" alt="Nova tela 3" onclick="abrirModal(this.src)">
-          <img src="assets/telaintro1.png" alt="Nova tela de intro" onclick="abrirModal(this.src)">
-          <img src="assets/90.png" alt="Novo golpe 90" onclick="abrirModal(this.src)">
-          <img src="assets/91.png" alt="Novo golpe 91" onclick="abrirModal(this.src)">
-          <img src="assets/92.png" alt="Novo golpe 92" onclick="abrirModal(this.src)">
-          <img src="assets/93.png" alt="Novo golpe 93" onclick="abrirModal(this.src)">
-          <img src="assets/94.png" alt="Novo golpe 94" onclick="abrirModal(this.src)">
-          <img src="assets/95.png" alt="Novo golpe 95" onclick="abrirModal(this.src)">
-          <img src="assets/96.png" alt="Novo golpe 96" onclick="abrirModal(this.src)">
+          <img src="assets/nova-tela-1.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/nova-tela-2.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/nova-tela-3.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/telaintro1.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/90.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/91.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/92.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/93.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/94.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/95.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/96.png" alt="" onclick="abrirModal(this.src)">
         </div>
       </div>
       
@@ -476,6 +490,20 @@
             <div class="comando comando-er-roxo">2 C</div>
             <div class="comando comando-er-magenta">S+C</div>
           </div>
+
+          <h3 style="margin-top: 40px;">Evil Ken</h3>
+          <img src="assets/evilken.png" alt="Evil Ken com várias variações de cores">
+          <div class="comandos-faixa">
+            <div class="comando comando-ek-ferrugem-claro">SR</div>
+            <div class="comando comando-ek-verde-azulado">SM</div>
+            <div class="comando comando-ek-mostarda-escuro">SF</div>
+            <div class="comando comando-ek-vermelho">CR</div>
+            <div class="comando comando-ek-verde-oliva">CM</div>
+            <div class="comando comando-ek-roxo">CF</div>
+            <div class="comando comando-ek-azul-marinho">2 C</div>
+            <div class="comando comando-ek-cinza">2 S</div>
+            <div class="comando comando-ek-vinho">S+C</div>
+          </div>
         </div>
       </div>
     </section>
@@ -490,14 +518,14 @@
         </div>
 
         <div class="galeria-prints">
-          <img src="assets/screen1.png" alt="Print da tela de seleção" onclick="abrirModal(this.src)">
-          <img src="assets/04.png" alt="Print 04" onclick="abrirModal(this.src)">
-          <img src="assets/26.png" alt="Print 26" onclick="abrirModal(this.src)">
-          <img src="assets/27.png" alt="Print 27" onclick="abrirModal(this.src)">
-          <img src="assets/32.png" alt="Print 32" onclick="abrirModal(this.src)">
-          <img src="assets/35.png" alt="Print 35" onclick="abrirModal(this.src)">
-          <img src="assets/42.png" alt="Print 42" onclick="abrirModal(this.src)">
-          <img src="assets/54.png" alt="Print 54" onclick="abrirModal(this.src)">
+          <img src="assets/screen1.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/04.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/26.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/27.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/32.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/35.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/42.png" alt="" onclick="abrirModal(this.src)">
+          <img src="assets/54.png" alt="" onclick="abrirModal(this.src)">
         </div>
       </div>
     </section>
@@ -511,18 +539,18 @@
       </div>
 
       <div class="galeria-prints" style="margin-top: 25px;">
-        <img src="assets/19.png" alt="Print 19" onclick="abrirModal(this.src)">
-        <img src="assets/20.png" alt="Print 20" onclick="abrirModal(this.src)">
-        <img src="assets/21.png" alt="Print 21" onclick="abrirModal(this.src)">
-        <img src="assets/22.png" alt="Print 22" onclick="abrirModal(this.src)">
-        <img src="assets/7.png" alt="Print 7" onclick="abrirModal(this.src)">
-        <img src="assets/8.png" alt="Print 8" onclick="abrirModal(this.src)">
-        <img src="assets/9.png" alt="Print 9" onclick="abrirModal(this.src)">
-        <img src="assets/10.png" alt="Print 10" onclick="abrirModal(this.src)">
-        <img src="assets/11.png" alt="Print 11" onclick="abrirModal(this.src)">
-        <img src="assets/16.png" alt="Print 16" onclick="abrirModal(this.src)">
-        <img src="assets/17.png" alt="Print 17" onclick="abrirModal(this.src)">
-        <img src="assets/18.png" alt="Print 18" onclick="abrirModal(this.src)">
+        <img src="assets/19.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/20.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/21.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/22.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/7.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/8.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/9.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/10.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/11.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/16.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/17.png" alt="" onclick="abrirModal(this.src)">
+        <img src="assets/18.png" alt="" onclick="abrirModal(this.src)">
       </div>
     </section>
 
